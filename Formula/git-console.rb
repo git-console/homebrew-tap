@@ -1,25 +1,25 @@
 class GitConsole < Formula
   desc "Follow every change on GitHub, from review to release, in your terminal"
   homepage "https://github.com/git-console/git-console#readme"
-  version "0.1.1"
+  version "0.1.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/git-console/git-console/releases/download/v0.1.1/git-console-aarch64-apple-darwin.tar.gz"
-      sha256 "87ed505f37edc082d638f568acfb92b5d14598dac6cf6ed24b9c716838b1bafe"
+      url "https://github.com/git-console/git-console/releases/download/v0.1.2/git-console-aarch64-apple-darwin.tar.gz"
+      sha256 "3c80c8dad0f11b4eae9b67865bfd9b27e5da248c8234ddf8c9216dc804b144b1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/git-console/git-console/releases/download/v0.1.1/git-console-x86_64-apple-darwin.tar.gz"
-      sha256 "71d91cbc4c2649894b6eaf0a3cfa8440cd7ed29a9cb0c614dfaf55dcd97667eb"
+      url "https://github.com/git-console/git-console/releases/download/v0.1.2/git-console-x86_64-apple-darwin.tar.gz"
+      sha256 "a61c8b7e116be524cc3e3f44e6b39ab5b6ab07df7c4027513bb1dd858d9b4d74"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/git-console/git-console/releases/download/v0.1.1/git-console-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9d1b215bef3ffd3cbce6ff2c267c0fb40632445f1dad6cdc031d5acead451507"
+      url "https://github.com/git-console/git-console/releases/download/v0.1.2/git-console-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "17b5623fedcca38d41775b109421723e274cf1f4f1151508176867d1558dd3be"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/git-console/git-console/releases/download/v0.1.1/git-console-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "650136199ee5e04d54dd8cfae5636783693d30a8e67a7091b502ca985a427ede"
+      url "https://github.com/git-console/git-console/releases/download/v0.1.2/git-console-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1dc105868d9a3d01df602b39505bd1e96e8a682364e791d8b4b18e5efb8a3050"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
